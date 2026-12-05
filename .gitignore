@@ -1,0 +1,12 @@
+
+venv/
+__pycache__/
+*.pyc
+
+data/
+models/
+reports/
+logs/
+
+.dvclive/
+.DS_Store
